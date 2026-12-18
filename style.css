@@ -1,0 +1,20 @@
+@import "tailwindcss";
+body{background:#f5f6f2;color:#182f2b;font:16px/1.5 system-ui}
+button,select{cursor:pointer}
+.primary,header span{background:#135b49;color:white;border-radius:12px;padding:12px 18px;font-weight:600}
+header span{padding:5px 12px;background:#d5ef9d;color:#164d40}
+section,dialog{background:white;padding:clamp(16px,3vw,28px);border-radius:22px;border:1px solid #e4e8e1;min-width:0}
+.hero{background:repeating-radial-gradient(circle at 110% 120%,transparent 0 14px,#ffffff10 15px 16px),#124c40;color:white}
+.hero small{color:#d5ef9d}
+h2{font-weight:650;font-size:19px}
+i{width:10px;height:10px;border-radius:50%}
+input,select{background:white;border:1px solid #dce1da;padding:10px 12px;border-radius:10px;font-size:14px;max-width:100%}
+dialog{margin:auto;width:min(400px,94vw)}
+dialog::backdrop{background:#102d2966}
+label input{display:block;width:100%;margin-top:5px}
+[role=alert]{color:#ad2424}
+nav{display:flex;gap:4px;background:#e6ebe4;border-radius:14px;padding:5px;margin-bottom:30px}
+nav button{flex:1;padding:10px 0;font-size:clamp(14px,2vw,16px);font-weight:600;color:#50615b}
+nav [aria-current]{background:white;color:#135b49;box-shadow:0 1px 4px #13291618;border-radius:10px}
+button:disabled{cursor:default}
+.primary:disabled{opacity:.5}
